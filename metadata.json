@@ -1,0 +1,6 @@
+{
+  "name": "اپیکدیا",
+  "description": "اپلیکیشن هوشمند کنترل عادت‌های دیجیتال، تأخیر آگاهانه، مسدودسازی برنامه‌ها، حالت تمرکز و تحلیل رفتار",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">اپیکدیا</string>
+    <string name="accessibility_service_label">سرویس محافظت و تأخیر هوشمند اپیکدیا</string>
+    <string name="accessibility_service_description">اپیکدیا تنها نام بسته برنامه فعال در پیش‌زمینه را برای اعمال تأخیر هوشمند، مسدودسازی زمان‌بندی‌شده و حالت تمرکز بررسی می‌کند. هیچ متن، پیام، رمز عبور یا اطلاعات شخصی خوانده یا ذخیره نمی‌شود و تمام پردازش‌ها به‌صورت کاملاً آفلاین روی دستگاه انجام می‌گردد.</string>
+    <string name="notification_channel_focus_name">جلسات تمرکز و قفل تعهد</string>
+    <string name="notification_channel_focus_desc">اعلان وضعیت تایمر تمرکز و یادآوری جلسات فعال</string>
+    <string name="notification_channel_coach_name">مربی هوشمند دیجیتال</string>
+    <string name="notification_channel_coach_desc">پیشنهادهای کاربردی و تحلیل‌های عادت دیجیتال</string>
+</resources>
